@@ -16,9 +16,9 @@ int main(int argc, string argv[])
         printf("Usage: %s word\n", argv[0]);
         return 1;
     }
-    
+
     encode(argv[1]);
-    
+
     return 0;
 }
 

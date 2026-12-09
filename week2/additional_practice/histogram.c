@@ -22,7 +22,7 @@ int main(void)
         students = get_int("Number of students: ");
     }
     while (students < 1);
-    
+
     int scores[students];
     int score = 0;
 
@@ -46,7 +46,7 @@ int main(void)
 void print_sign(int arr[], int n)
 {
     int record[RANGE] = {0};
-    
+
     for (int i = 0; i < n; i++)
     {
         if (arr[i] / 10 == 10)
@@ -84,6 +84,6 @@ float avg_score(int arr[], int n)
     {
         sum += arr[i];
     }
-    
+
     return sum / (float) n;
 }

@@ -17,7 +17,7 @@ int compare_maxiium(string s);
 int main(void)
 {
     string s = get_string("Input: ");
-    
+
     printf("%d 字母, %d 單字, %d 最長\n", count_letters(s), count_words(s), compare_maxiium(s));
 
     return 0;

@@ -1,7 +1,7 @@
 /*
  * 練什麼：float 轉整數的精度、整數除法與餘數。
  • 用 get_float 讀一個金額（美元，例如 4.20），負數就重新輸入。
- • 轉成「分」，用 25、10、5、1 分硬幣找零，印出最少需要幾枚。 
+ • 轉成「分」，用 25、10、5、1 分硬幣找零，印出最少需要幾枚。
 */
 
 #include <cs50.h>
@@ -15,7 +15,7 @@ int main(void)
     float dollars = 0.0;
     do
     {
-	dollars = get_float("Coins: ");
+        dollars = get_float("Coins: ");
     } while (dollars < 0.0);
 
     int n = (int) lround((dollars * 100));

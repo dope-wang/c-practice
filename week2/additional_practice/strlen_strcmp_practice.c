@@ -18,7 +18,7 @@ int main(void)
 
     string cmp_a = get_string("A: ");
     string cmp_b = get_string("B: ");
-    
+
     printf("Result: %d\n", my_strcmp(cmp_a, cmp_b));
 
     return 0;
@@ -46,6 +46,6 @@ int my_strcmp(string a, string b)
         }
         i++;
     }
-    
+
     return a[i] - b[i];
 }

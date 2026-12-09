@@ -20,23 +20,23 @@ int main(void)
 
     if (!flag)
     {
-	printf("不是三角形\n");
-	return 0;
+        printf("不是三角形\n");
+        return 0;
     }
     else if (a == b && b == c)
     {
-	printf("正三角形\n");
-	return 0;
+        printf("正三角形\n");
+        return 0;
     }
     else if (a == b || b == c || a == c)
     {
-	printf("等腰三角形\n");
-    	return 0;
+        printf("等腰三角形\n");
+        return 0;
     }
     else
     {
-	printf("不等邊三角形\n");
-    	return 0;
+        printf("不等邊三角形\n");
+        return 0;
     }
 }
 
@@ -44,11 +44,11 @@ bool is_triangle(int a, int b, int c)
 {
     if (a <= 0 || b <= 0 || c <= 0)
     {
-	return false;
+        return false;
     }
     if (a <= (c - b) || a <= (b - c) || b <= (a - c))
     {
-	return false;
+        return false;
     }
 
     return true;
