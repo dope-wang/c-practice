@@ -3,3 +3,4 @@ bin/
 *.o
 a.out
 *.save
+*.swp
