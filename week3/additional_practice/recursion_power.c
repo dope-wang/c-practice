@@ -24,7 +24,7 @@ int main(void)
     while (exponent < 0);
 
     printf("%d\n", power(base, exponent));
-    
+
     return 0;
 }
 

@@ -20,6 +20,7 @@ int main(void)
         printf("False\n");
     }
 
+    return 0;
 }
 
 // abba 0 3 -> 1 2 -> 2 1 racecar -> 0 6 -> 1 5 -> 2 4 -> 3 3

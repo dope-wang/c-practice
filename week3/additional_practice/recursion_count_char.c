@@ -9,7 +9,7 @@ int count_char(string s, char c, int i);
 
 int main(void)
 {
-    
+
     string s = get_string("Input string: ");
     char c = get_char("Input char: ");
 
